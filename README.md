@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-showing-route/"><img src="docs/cover.webp" alt="帶看行程排路線：八間房子，自動排出最順的一條路" width="100%"></a></p>
+
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-showing-route/"><img alt="打開來用" src="https://img.shields.io/badge/%E2%96%B6%20%E6%89%93%E9%96%8B%E4%BE%86%E7%94%A8-2c7a3f?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Turn a CSV of listings into the smoothest viewing route, with map and Google Maps navigation.</sub></p>
+<!-- 門面結束 -->
+
 # tw-showing-route｜集體帶看行程表
 
 房仲店的「集體帶看」（集看）：一次要帶同事或客戶看 5～10 間物件，誰先誰後常常排得繞來繞去。
@@ -13,6 +21,14 @@
 線上試用（示範資料）：https://larryveryhandsome.github.io/tw-showing-route/
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 適合誰
 
