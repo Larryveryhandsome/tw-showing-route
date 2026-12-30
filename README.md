@@ -1,7 +1,7 @@
 <!-- 門面開始 -->
 <p align="center"><a href="https://larryveryhandsome.github.io/tw-showing-route/"><img src="docs/cover.webp" alt="帶看行程排路線：八間房子，自動排出最順的一條路" width="100%"></a></p>
 
-<p align="center"><a href="https://larryveryhandsome.github.io/tw-showing-route/"><img alt="打開來用" src="https://img.shields.io/badge/%E2%96%B6%20%E6%89%93%E9%96%8B%E4%BE%86%E7%94%A8-2c7a3f?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-showing-route/"><img alt="打開來用" src="https://img.shields.io/badge/%E2%96%B6%20%E6%89%93%E9%96%8B%E4%BE%86%E7%94%A8-2c7a3f?style=for-the-badge"></a> <a href="https://line.me/R/ti/p/%40141bvcds"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
 
 <p align="center"><sub>Turn a CSV of listings into the smoothest viewing route, with map and Google Maps navigation.</sub></p>
 <!-- 門面結束 -->
@@ -147,8 +147,8 @@ npm test
 
 歡迎加 LINE 跟我們聊。我們會依需求的範圍與複雜度報價，原則上以實際報價單為準。
 
-<a href="https://line.me/ti/p/xzHT2IywOM"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/zh-Hant.png" alt="加入好友" height="36"></a>
+<a href="https://line.me/R/ti/p/%40141bvcds"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/zh-Hant.png" alt="加入好友" height="36"></a>
 
-- 💬 LINE：[林其衞](https://line.me/ti/p/xzHT2IywOM)（請註明「集體帶看行程 客製化」）
+- 💬 [LINE 官方帳號 @141bvcds（林其衞）](https://line.me/R/ti/p/%40141bvcds)（請註明「集體帶看行程 客製化」）
 - 🏢 留白事務所：網頁設計、AI 自動化、房仲遠端助理
 - 👤 作者：[留白事務所](https://github.com/Larryveryhandsome)
